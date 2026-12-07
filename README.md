@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AppSumo Licensing API Documentation - v2.
+AppSumo is a marketplace offering lifetime software deals for entrepreneurs, providing a licensing API that enables partners to manage licenses, activate customer accounts, and integrate with AppSumo’s platform. The API includes endpoints for creating, validating, and revoking licenses, as well as handling OAuth flows and webhooks for real-time updates. It supports AI-driven licensing setups and integrates with partner products to streamline user onboarding and license key distribution.
 
-**Areas:** Marketplace · Software-as-a-Service · Software Deals
+**Areas:** Marketplace · Software-as-a-Service · Software Deals · E-commerce · SaaS Marketplace
 
 ## AppSumo on APIs.io
 
@@ -91,12 +91,13 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Appsumo Agentic Access](https://apis.io/agentic-access/appsumo/appsumo-agentic-access/)
+- [AppSumo Agentic Access](https://apis.io/agentic-access/appsumo/appsumo-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (2)
 
 The data models the API reads and writes.
 
+- [PartnerProfile](https://apis.io/schemas/appsumo/appsumo-partner-profile/)
 - [License](https://apis.io/schemas/appsumo/license/)
 
 #### JSON Structure (1)
@@ -132,37 +133,38 @@ Postman and Open Collection request collections.
 - [AppSumo Licensing Licenses API](https://apis.io/collections/appsumo/postman-appsumo-licenses-api/)
 - [AppSumo Licensing Licenses Profile API](https://apis.io/collections/appsumo/postman-appsumo-profile-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [AppSumo — jsonschema rules](https://apis.io/rules/appsumo/appsumo-jsonschema-spectral-rules/)
+- [AppSumo API Rules](https://apis.io/rules/appsumo/appsumo-rules/)
 - [AppSumo API Rules](https://apis.io/rules/appsumo/appsumo-spectral-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Appsumo Authentication](https://apis.io/security/appsumo/appsumo-authentication/)
-- [Appsumo Domain Security](https://apis.io/security/appsumo/appsumo-domain-security/)
+- [AppSumo Authentication](https://apis.io/security/appsumo/appsumo-authentication/)
+- [AppSumo Domain Security](https://apis.io/security/appsumo/appsumo-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Appsumo Plans Pricing](https://apis.io/plans/appsumo/appsumo-plans-pricing/)
+- [AppSumo Plans Pricing](https://apis.io/plans/appsumo/appsumo-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Appsumo Rate Limits](https://apis.io/rate-limits/appsumo/appsumo-rate-limits/)
+- [AppSumo Rate Limits](https://apis.io/rate-limits/appsumo/appsumo-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Appsumo Finops](https://apis.io/finops/appsumo/appsumo-finops/)
+- [AppSumo Finops](https://apis.io/finops/appsumo/appsumo-finops/)
 
 ## Where to find this API
 
